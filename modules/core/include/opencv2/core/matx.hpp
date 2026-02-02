@@ -224,6 +224,8 @@ typedef Matx<float, 1, 3> Matx13f;
 typedef Matx<double, 1, 3> Matx13d;
 typedef Matx<float, 1, 4> Matx14f;
 typedef Matx<double, 1, 4> Matx14d;
+typedef Matx<float, 1, 5> Matx15f;
+typedef Matx<double, 1, 5> Matx15d;
 typedef Matx<float, 1, 6> Matx16f;
 typedef Matx<double, 1, 6> Matx16d;
 
@@ -240,6 +242,8 @@ typedef Matx<float, 2, 2> Matx22f;
 typedef Matx<double, 2, 2> Matx22d;
 typedef Matx<float, 2, 3> Matx23f;
 typedef Matx<double, 2, 3> Matx23d;
+typedef Matx<float, 2, 5> Matx25f;
+typedef Matx<double, 2, 5> Matx25d;
 typedef Matx<float, 3, 2> Matx32f;
 typedef Matx<double, 3, 2> Matx32d;
 
@@ -463,6 +467,7 @@ typedef Vec<float, 6> Vec6f;
 typedef Vec<double, 2> Vec2d;
 typedef Vec<double, 3> Vec3d;
 typedef Vec<double, 4> Vec4d;
+typedef Vec<double, 5> Vec5d;
 typedef Vec<double, 6> Vec6d;
 /** @} */
 
